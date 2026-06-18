@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/editRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?android:colorBackground"
+    android:orientation="vertical"
+    tools:context=".NoteEditActivity">
+
+    <!-- Grande carte colorée qui prend toute la hauteur disponible -->
+    <LinearLayout
+        android:id="@+id/noteCardView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_margin="16dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:padding="16dp"
+        tools:background="@color/green">
+
+        <!-- Titre -->
+        <EditText
+            android:id="@+id/titleEditText"
+            style="@style/TextTitle3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@android:color/transparent"
+            android:hint="@string/title_hint"
+            android:inputType="textCapSentences"
+            android:maxLines="1"
+            android:textColor="@color/white"
+            android:textColorHint="#80FFFFFF"
+            tools:text="Note 1" />
+
+        <!-- Contenu -->
+        <EditText
+            android:id="@+id/contentEditText"
+            style="@style/TextBody1"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginTop="8dp"
+            android:layout_weight="1"
+            android:background="@android:color/transparent"
+            android:gravity="top"
+            android:hint="@string/content_hint"
+            android:inputType="textMultiLine|textCapSentences"
+            android:textColor="@color/white"
+            android:textColorHint="#80FFFFFF"
+            tools:text="Lorem ipsum dolor sit amet…" />
+    </LinearLayout>
+
+    <!-- Ligne boutons suppression/partage (visible uniquement en modification) -->
+    <LinearLayout
+        android:id="@+id/secondaryActions"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:visibility="gone"
+        tools:visibility="visible">
+
+        <ImageButton
+            android:id="@+id/deleteButton"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/delete"
+            android:src="@drawable/ic_delete" />
+
+        <ImageButton
+            android:id="@+id/shareButton"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/share"
+            android:src="@drawable/ic_share" />
+
+    </LinearLayout>
+
+    <!-- Bouton Créer / Modifier plein-largeur -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/saveButton"
+        style="@style/TextTitle4"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="16dp"
+        android:backgroundTint="@color/black"
+        android:text="@string/create_note"
+        android:textColor="@color/white" />
+
+</LinearLayout>

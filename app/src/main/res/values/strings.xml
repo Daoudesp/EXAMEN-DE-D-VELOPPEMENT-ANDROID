@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">Gestionnaire de Notes</string>
+    <string name="notes_title">Notes</string>
+    <string name="empty_notes">Aucune notes</string>
+    <string name="search_hint">Rechercher une note…</string>
+    <string name="favorites">Favoris</string>
+    <string name="favorites_active">Favoris ✓</string>
+    <string name="add_note">Ajouter une note</string>
+    <string name="title_hint">Titre</string>
+    <string name="content_hint">Contenu</string>
+    <string name="save">Enregistrer</string>
+    <string name="create_note">Créer</string>
+    <string name="modify_note">Modifier</string>
+    <string name="delete">Supprimer</string>
+    <string name="share">Partager</string>
+    <string name="new_note">Nouvelle note</string>
+    <string name="edit_note">Modifier la note</string>
+    <string name="choose_color">Choisir une couleur</string>
+    <string name="note_counter">%1$d note(s)</string>
+    <string name="sort_by_date">Trier par date</string>
+    <string name="sort_by_title">Trier par titre</string>
+    <string name="error_empty_note">Le titre et le contenu ne peuvent pas être vides.</string>
+    <string name="note_saved">Note enregistrée</string>
+    <string name="note_deleted">Note supprimée</string>
+    <string name="share_note_title">Partager la note</string>
+    <string name="share_note_subject">Note : %1$s</string>
+    <string name="share_note_body">%1$s\n\n%2$s</string>
+    <string name="favorite_added">Ajoutée aux favoris</string>
+    <string name="favorite_removed">Retirée des favoris</string>
+</resources>
